@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { APPS } from "../../../../libs/apps";
+
+const APP_NAME = APPS.combustivel.name;
+const APP_SLUG = APPS.combustivel.slug;
 
 const DEV_NAME = process.env.NEXT_PUBLIC_DEV_NAME ?? "Estanis";
 const DEV_EMAIL = process.env.NEXT_PUBLIC_DEV_EMAIL ?? "contato@example.com";
-const APP_NAME =
-  process.env.NEXT_PUBLIC_APP_NAME ?? "Combustível — Calculadora e Controle";
-const APP_SLUG = process.env.NEXT_PUBLIC_APP_SLUG ?? "combustivel";
 
 export default function PrivacyPage() {
   return (
