@@ -17,6 +17,9 @@ Abra http://localhost:3000
 - `/apps/combustivel`
 - `/apps/combustivel/privacidade`
 - `/apps/combustivel/termos`
+- `/apps/dose-certa`
+- `/apps/dose-certa/privacidade`
+- `/apps/dose-certa/termos`
 
 ## Deploy
 

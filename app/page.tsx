@@ -87,13 +87,21 @@ export default function Home() {
                   </Link>
                 </div>
               </article>
-              <article className="card">
-                <div className="icon">＋</div>
-                <h3>Próximo app</h3>
-                <p>
-                  Novos aplicativos serão adicionados aqui conforme forem
-                  publicados.
-                </p>
+              <article className="card app-card">
+                <div>
+                  <div className="icon">⏰</div>
+                  <span className="badge">Em breve</span>
+                  <h3 className="app-title">Dose Certa</h3>
+                  <p>
+                    Lembretes de remédios e cuidados diários, com aviso opcional
+                    a uma pessoa de confiança.
+                  </p>
+                </div>
+                <div className="actions" style={{ marginTop: 0 }}>
+                  <Link className="btn primary" href="/apps/dose-certa">
+                    Ver app
+                  </Link>
+                </div>
               </article>
               <article className="card">
                 <div className="icon">✦</div>
