@@ -13,4 +13,9 @@ export const APPS = {
     name: "Dose Certa — Saúde & Família",
     shortName: "Dose Certa",
   },
+  numeroFacil: {
+  slug: "numero-facil-loteria",
+  name: "Número Fácil Loteria",
+  shortName: "Número Fácil",
+},
 } as const;
