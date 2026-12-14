@@ -103,6 +103,25 @@ export default function Home() {
                   </Link>
                 </div>
               </article>
+              <article className="card app-card">
+                <div>
+                  <div className="icon">🎲</div>
+                  <span className="badge">Em breve</span>
+                  <h3 className="app-title">Número Fácil Loteria</h3>
+                  <p>
+                    Gere, organize e compartilhe jogos da Lotofácil, Mega-Sena,
+                    Quina e Lotomania.
+                  </p>
+                </div>
+                <div className="actions" style={{ marginTop: 0 }}>
+                  <Link
+                    className="btn primary"
+                    href="/apps/numero-facil-loteria"
+                  >
+                    Ver app
+                  </Link>
+                </div>
+              </article>
               <article className="card">
                 <div className="icon">✦</div>
                 <h3>Projetos futuros</h3>

@@ -20,6 +20,9 @@ Abra http://localhost:3000
 - `/apps/dose-certa`
 - `/apps/dose-certa/privacidade`
 - `/apps/dose-certa/termos`
+- `/apps/numero-facil-loteria`
+- `/apps/numero-facil-loteria/privacidade`
+- `/apps/numero-facil-loteria/termos`
 
 ## Deploy
 

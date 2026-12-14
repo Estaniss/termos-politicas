@@ -1,5 +1,5 @@
 {
   "/page": "app/page.js",
-  "/apps/combustivel/page": "app/apps/combustivel/page.js",
-  "/apps/combustivel/privacidade/page": "app/apps/combustivel/privacidade/page.js"
+  "/apps/numero-facil-loteria/page": "app/apps/numero-facil-loteria/page.js",
+  "/apps/numero-facil-loteria/privacidade/page": "app/apps/numero-facil-loteria/privacidade/page.js"
 }
